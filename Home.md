@@ -1,1 +1,3 @@
-Welcome to the thunderboard wiki!
+Bem vindo a página principal da Thunderboard.
+
+
